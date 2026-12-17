@@ -5,7 +5,9 @@ description = "Project template"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
+    "emoji>=2.16.0",
     "pydantic-settings>=2.4",
+    "pypdf>=7.4.0",
 ]
 
 [dependency-groups]
@@ -13,7 +15,11 @@ dev = [
     "pytest>=8.0",
     "ruff>=0.6",
 ]
-
+p2 = [
+    "sentence-transformers",
+    "chromadb",
+    "rank-bm25",
+]
 [build-system]
 requires = ["hatchling"]
 build-backend = "hatchling.build"
