@@ -8,6 +8,8 @@ dependencies = [
     "emoji>=2.16.0",
     "pydantic-settings>=2.4",
     "pypdf>=7.4.0",
+    "fastapi",
+    "uvicorn[standard]",
 ]
 
 [dependency-groups]
@@ -19,6 +21,7 @@ p2 = [
     "sentence-transformers",
     "chromadb",
     "rank-bm25",
+    "openai"
 ]
 [build-system]
 requires = ["hatchling"]
