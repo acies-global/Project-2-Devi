@@ -10,12 +10,17 @@ dependencies = [
     "pypdf>=7.4.0",
     "fastapi",
     "uvicorn[standard]",
+    "sentence-transformers",
+    "chromadb",
+    "rank-bm25",
+    "openai",
 ]
 
 [dependency-groups]
 dev = [
     "pytest>=8.0",
     "ruff>=0.6",
+    "httpx2>=2.12.0",
 ]
 p2 = [
     "sentence-transformers",

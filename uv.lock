@@ -239,15 +239,20 @@ name = "app"
 version = "0.1.0"
 source = { editable = "." }
 dependencies = [
+    { name = "chromadb" },
     { name = "emoji" },
     { name = "fastapi" },
+    { name = "openai" },
     { name = "pydantic-settings" },
     { name = "pypdf" },
+    { name = "rank-bm25" },
+    { name = "sentence-transformers" },
     { name = "uvicorn", extra = ["standard"] },
 ]
 
 [package.dev-dependencies]
 dev = [
+    { name = "httpx2" },
     { name = "pytest" },
     { name = "ruff" },
 ]
@@ -260,15 +265,20 @@ p2 = [
 
 [package.metadata]
 requires-dist = [
+    { name = "chromadb" },
     { name = "emoji", specifier = ">=2.16.0" },
     { name = "fastapi" },
+    { name = "openai" },
     { name = "pydantic-settings", specifier = ">=2.4" },
     { name = "pypdf", specifier = ">=7.4.0" },
+    { name = "rank-bm25" },
+    { name = "sentence-transformers" },
     { name = "uvicorn", extras = ["standard"] },
 ]
 
 [package.metadata.requires-dev]
 dev = [
+    { name = "httpx2", specifier = ">=2.12.0" },
     { name = "pytest", specifier = ">=8.0" },
     { name = "ruff", specifier = ">=0.6" },
 ]
