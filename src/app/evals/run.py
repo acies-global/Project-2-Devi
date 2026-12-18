@@ -461,7 +461,6 @@ def generate_comparison_report(
 ) -> str:
     """Generate the three-way before-and-after comparison."""
 
-
     vector_by_id = {result["id"]: result for result in vector_results["question_results"]}
 
     hybrid_by_id = {result["id"]: result for result in hybrid_results["question_results"]}

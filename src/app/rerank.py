@@ -56,7 +56,7 @@ def rerank_chunks(
     # Attach reranking scores to the retrieved chunks.
     reranked_chunks = []
 
-    for chunk, score in zip(candidate_chunks, scores,strict=False):
+    for chunk, score in zip(candidate_chunks, scores, strict=False):
         reranked_chunks.append(
             {
                 **chunk,
