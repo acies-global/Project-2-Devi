@@ -1,11 +1,11 @@
 # RAG Retrieval Improvement Comparison
 
-**Generated:** 2026-12-18T00:11:06+05:30
+**Generated:** 2026-12-27T08:16:44+05:30
 
 ## 1. Evaluation Configuration
 
-- Total questions: 40
-- Answerable questions: 35
+- Total questions: 55
+- Answerable questions: 50
 - Unanswerable questions: 5
 - Final top K: 5
 - Hybrid candidate K: 20
@@ -15,18 +15,18 @@
 
 | Metric | Vector Search | Hybrid Search | Hybrid + Reranking |
 |---|---:|---:|---:|
-| Recall@5 | 60.00% | 68.57% | 80.00% |
-| MRR | 0.3862 | 0.5167 | 0.6548 |
-| Successful retrievals | 21 | 24 | 28 |
-| Failed retrievals | 14 | 11 | 7 |
-| Average latency (seconds) | 1.0773 | 1.2246 | 2.5823 |
+| Recall@5 | 60.00% | 74.00% | 82.00% |
+| MRR | 0.4070 | 0.5750 | 0.7050 |
+| Successful retrievals | 30 | 37 | 41 |
+| Failed retrievals | 20 | 13 | 9 |
+| Average latency (seconds) | 1.7713 | 1.8957 | 3.4006 |
 
 ## 3. Improvement Over Previous Stage
 
 | Metric | Vector to Hybrid | Hybrid to Reranked |
 |---|---:|---:|
-| Recall@5 change | +8.57 percentage points | +11.43 percentage points |
-| MRR change | +0.1305 | +0.1381 |
+| Recall@5 change | +14.00 percentage points | +8.00 percentage points |
+| MRR change | +0.1680 | +0.1300 |
 
 ## 4. Per-Question Comparison
 
@@ -67,6 +67,21 @@
 | q38 | 1 | - | 3 | Lost | Recovered |
 | q39 | - | - | 2 | Not found | Recovered |
 | q40 | - | 1 | 4 | Recovered | Worsened |
+| q41 | - | 3 | 1 | Recovered | Improved |
+| q42 | 1 | 1 | 1 | Unchanged | Unchanged |
+| q43 | - | 2 | 3 | Recovered | Worsened |
+| q44 | 1 | 1 | 1 | Unchanged | Unchanged |
+| q45 | 1 | 1 | 1 | Unchanged | Unchanged |
+| q46 | 2 | 1 | 1 | Improved | Unchanged |
+| q47 | 2 | 1 | 1 | Improved | Unchanged |
+| q48 | 2 | - | 1 | Lost | Recovered |
+| q49 | - | 1 | 1 | Recovered | Unchanged |
+| q50 | 1 | 1 | 1 | Unchanged | Unchanged |
+| q51 | 1 | 1 | - | Unchanged | Lost |
+| q52 | - | - | 1 | Not found | Recovered |
+| q53 | 3 | 1 | 1 | Improved | Unchanged |
+| q54 | - | 2 | 1 | Recovered | Improved |
+| q55 | - | 3 | - | Recovered | Lost |
 
 ## 5. Conclusion
 

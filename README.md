@@ -14,7 +14,6 @@ Three retrieval approaches were implemented and evaluated:
 
 The purpose of these improvements was to increase retrieval accuracy and ensure that the most relevant documentation appears near the top of the results.
 
-
 ###  Embedding Generation and Vector Database
 
 Each documentation chunk is converted into a numerical representation called an embedding.
@@ -38,8 +37,6 @@ When a user submits a question:
 4. The retrieved chunks are passed to the answer-generation component.
 
 This allows the application to find relevant documentation even when the wording of the question differs from the wording in the original documentation.
-
----
 
 ##  Approach 1: Vector Search (Baseline)
 
@@ -65,16 +62,16 @@ Even though the wording is different, vector search can identify the semantic re
 ### Vector Search Evaluation Results
 
 | Metric                  | Result |
-
-| Total questions         | 40 |
-| Answerable questions    | 35 |
-| Unanswerable questions  | 5 |
-| Top K                   | 5 |
+|-------------------------|--------|
+| Total questions         | 55     |
+| Answerable questions    | 50     |
+| Unanswerable questions  | 5      |
+| Top K                   | 5      |
 | Recall@5                | 60.00% |
-| MRR                     | 0.3862 |
-| Successful retrievals   | 21/35 |
-| Failed retrievals       | 14 |
-
+| MRR                     | 0.4070 |
+| Successful retrievals   | 30/50  |
+| Failed retrievals       | 20     |
+| Average latency         | 1.7713 seconds |
 ---
 
 ## Approach 2: Hybrid Search (Vector Search + BM25)
@@ -156,11 +153,11 @@ Combining the two approaches helps improve retrieval coverage.
 ### Hybrid Search Evaluation Results
 
 | Metric                 | Vector Search | Hybrid Search |
-
-| Recall@5               | 60.00%        | 68.57% |
-| MRR                    | 0.3862        | 0.5167 |
-| Successful retrievals  | 21/35         | 24/35 |
-| Failed retrievals      | 14            | 11 |
+|------------------------|---------------|---------------|
+| Recall@5               | 60.00%        | 74.00%        |
+| MRR                    | 0.4070        | 0.5750        |
+| Successful retrievals  | 30/50         | 37/50         |
+| Failed retrievals      | 20            | 13            |
 
 
 ## Approach 3: Hybrid Search + Cross-Encoder Reranking
@@ -190,12 +187,12 @@ Unlike a bi-encoder embedding model, which separately encodes the question and d
 
 ### Reranked Search Evaluation Results
 
-| Metric                   | Hybrid Search  | Hybrid + Reranking |
-
-| Recall@5                 | 68.57%         | 80.00% |
-| MRR                      | 0.5167         | 0.6548 |
-| Successful retrievals    | 24/35          | 28/35 |
-| Failed retrievals        | 11             | 7 |
+| Metric                   | Hybrid Search | Hybrid + Reranking |
+|--------------------------|---------------|--------------------|
+| Recall@5                 | 74.00%        | 82.00%             |
+| MRR                      | 0.5750        | 0.7050             |
+| Successful retrievals    | 37/50         | 41/50              |
+| Failed retrievals        | 13            | 9                  |
 
 **Improvement over Hybrid Search:**
 
@@ -211,27 +208,15 @@ Unlike a bi-encoder embedding model, which separately encodes the question and d
 The following table summarizes the evaluation results across all three retrieval approaches.
 
 | Metric                     | Vector Search | Hybrid Search | Hybrid + Reranking |
-
-| Total questions            | 40            | 40            | 40                 |
-| Answerable questions       | 35            | 35            | 35                 |
+|----------------------------|---------------|---------------|--------------------|
+| Total questions            | 55            | 55            | 55                 |
+| Answerable questions       | 50            | 50            | 50                 |
 | Unanswerable questions     | 5             | 5             | 5                  |
-| Recall@5                   | 60.00%        | 68.57%        | **80.00%**         |
-| MRR                        | 0.3862        | 0.5167        | **0.6548**         |
-| Successful retrievals      | 21/35         | 24/35         | **28/35**          |
+| Recall@5                   | 60.00%        | 74.00%        | **82.00%**         |
+| MRR                        | 0.4070        | 0.5750        | **0.7050**         |
+| Successful retrievals      | 30/50         | 37/50         | **41/50**          |
+| Failed retrievals          | 20            | 13            | **9**              |
 
-### Overall Improvement
-
-Comparing the final approach with the original Vector Search baseline:
-
-- Recall@5 increased from 60.00% to 80.00%.
-- Overall Recall@5 improvement: 20 percentage points.
-- MRR increased from 0.3862 to 0.6548.
-- Successful retrievals increased from 21 to 28.
-- Failed retrievals decreased from 14 to 7.
-
-The final retrieval approach achieved the best results among the three evaluated approaches.
-
----
 ### Recall@5
 
 Recall@5 measures whether the relevant documentation chunk is present anywhere in the top 5 retrieved results.

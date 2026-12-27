@@ -2,14 +2,14 @@
 
 **Retrieval method:** Vector
 
-**Generated:** 2026-12-18T00:08:53+05:30
+**Generated:** 2026-12-27T08:12:20+05:30
 
 ## 1. Evaluation Overview
 
 | Metric | Value |
 |---|---:|
-| Total questions | 40 |
-| Answerable questions | 35 |
+| Total questions | 55 |
+| Answerable questions | 50 |
 | Unanswerable questions | 5 |
 | Top K | 5 |
 | Candidate K | 20 |
@@ -24,15 +24,15 @@ Unanswerable questions are excluded from Recall@K and MRR.
 
 ### Recall@5
 
-21 / 35 = 0.6000 (60.00%)
+30 / 50 = 0.6000 (60.00%)
 
 ### Mean Reciprocal Rank (MRR)
 
-MRR = 0.3862
+MRR = 0.4070
 
 ### Average Retrieval Latency
 
-1.0773 seconds per question.
+1.7713 seconds per question.
 
 Latency is measured around the retrieval call. It can include model initialization or other first-call overhead.
 
@@ -41,10 +41,10 @@ Latency is measured around the retrieval call. It can include model initializati
 | Metric | Result |
 |---|---:|
 | Recall@5 | 60.00% |
-| MRR | 0.3862 |
-| Successful retrievals | 21/35 |
-| Failed retrievals | 14 |
-| Average latency | 1.0773 seconds |
+| MRR | 0.4070 |
+| Successful retrievals | 30/50 |
+| Failed retrievals | 20 |
+| Average latency | 1.7713 seconds |
 
 ## 5. Per-Question Results
 
@@ -62,7 +62,7 @@ Latency is measured around the retrieval call. It can include model initializati
 
 **Reciprocal rank:** 0.2500
 
-**Retrieval latency:** 1.3439 seconds
+**Retrieval latency:** 10.4662 seconds
 
 | Rank | Chunk ID | Source | Score | Relevant |
 |---:|---|---|---:|---|
@@ -86,7 +86,7 @@ Latency is measured around the retrieval call. It can include model initializati
 
 **Reciprocal rank:** 1.0000
 
-**Retrieval latency:** 1.0811 seconds
+**Retrieval latency:** 1.4801 seconds
 
 | Rank | Chunk ID | Source | Score | Relevant |
 |---:|---|---|---:|---|
@@ -110,7 +110,7 @@ Latency is measured around the retrieval call. It can include model initializati
 
 **Reciprocal rank:** 1.0000
 
-**Retrieval latency:** 1.0631 seconds
+**Retrieval latency:** 1.5568 seconds
 
 | Rank | Chunk ID | Source | Score | Relevant |
 |---:|---|---|---:|---|
@@ -134,7 +134,7 @@ Latency is measured around the retrieval call. It can include model initializati
 
 **Reciprocal rank:** 0.5000
 
-**Retrieval latency:** 1.1041 seconds
+**Retrieval latency:** 1.9367 seconds
 
 | Rank | Chunk ID | Source | Score | Relevant |
 |---:|---|---|---:|---|
@@ -158,7 +158,7 @@ Latency is measured around the retrieval call. It can include model initializati
 
 **Reciprocal rank:** 0.3333
 
-**Retrieval latency:** 1.0953 seconds
+**Retrieval latency:** 1.4159 seconds
 
 | Rank | Chunk ID | Source | Score | Relevant |
 |---:|---|---|---:|---|
@@ -182,7 +182,7 @@ Latency is measured around the retrieval call. It can include model initializati
 
 **Reciprocal rank:** 0.3333
 
-**Retrieval latency:** 1.0522 seconds
+**Retrieval latency:** 1.6342 seconds
 
 | Rank | Chunk ID | Source | Score | Relevant |
 |---:|---|---|---:|---|
@@ -206,7 +206,7 @@ Latency is measured around the retrieval call. It can include model initializati
 
 **Reciprocal rank:** 0.5000
 
-**Retrieval latency:** 1.0524 seconds
+**Retrieval latency:** 1.3451 seconds
 
 | Rank | Chunk ID | Source | Score | Relevant |
 |---:|---|---|---:|---|
@@ -230,7 +230,7 @@ Latency is measured around the retrieval call. It can include model initializati
 
 **Reciprocal rank:** 0.5000
 
-**Retrieval latency:** 1.0643 seconds
+**Retrieval latency:** 1.2596 seconds
 
 | Rank | Chunk ID | Source | Score | Relevant |
 |---:|---|---|---:|---|
@@ -254,7 +254,7 @@ Latency is measured around the retrieval call. It can include model initializati
 
 **Reciprocal rank:** 1.0000
 
-**Retrieval latency:** 1.0512 seconds
+**Retrieval latency:** 1.3550 seconds
 
 | Rank | Chunk ID | Source | Score | Relevant |
 |---:|---|---|---:|---|
@@ -276,7 +276,7 @@ Latency is measured around the retrieval call. It can include model initializati
 
 **Retrieval result:** Failed
 
-**Retrieval latency:** 1.0317 seconds
+**Retrieval latency:** 1.2513 seconds
 
 | Rank | Chunk ID | Source | Score | Relevant |
 |---:|---|---|---:|---|
@@ -298,7 +298,7 @@ Latency is measured around the retrieval call. It can include model initializati
 
 **Retrieval result:** Failed
 
-**Retrieval latency:** 1.0403 seconds
+**Retrieval latency:** 1.2993 seconds
 
 | Rank | Chunk ID | Source | Score | Relevant |
 |---:|---|---|---:|---|
@@ -320,7 +320,7 @@ Latency is measured around the retrieval call. It can include model initializati
 
 **Retrieval result:** Failed
 
-**Retrieval latency:** 1.0482 seconds
+**Retrieval latency:** 1.2386 seconds
 
 | Rank | Chunk ID | Source | Score | Relevant |
 |---:|---|---|---:|---|
@@ -344,7 +344,7 @@ Latency is measured around the retrieval call. It can include model initializati
 
 **Reciprocal rank:** 1.0000
 
-**Retrieval latency:** 1.0446 seconds
+**Retrieval latency:** 1.3970 seconds
 
 | Rank | Chunk ID | Source | Score | Relevant |
 |---:|---|---|---:|---|
@@ -368,7 +368,7 @@ Latency is measured around the retrieval call. It can include model initializati
 
 **Reciprocal rank:** 0.2000
 
-**Retrieval latency:** 1.2201 seconds
+**Retrieval latency:** 1.9029 seconds
 
 | Rank | Chunk ID | Source | Score | Relevant |
 |---:|---|---|---:|---|
@@ -392,7 +392,7 @@ Latency is measured around the retrieval call. It can include model initializati
 
 **Reciprocal rank:** 0.2000
 
-**Retrieval latency:** 1.0393 seconds
+**Retrieval latency:** 1.6915 seconds
 
 | Rank | Chunk ID | Source | Score | Relevant |
 |---:|---|---|---:|---|
@@ -416,7 +416,7 @@ Latency is measured around the retrieval call. It can include model initializati
 
 **Reciprocal rank:** 0.5000
 
-**Retrieval latency:** 1.0497 seconds
+**Retrieval latency:** 1.3180 seconds
 
 | Rank | Chunk ID | Source | Score | Relevant |
 |---:|---|---|---:|---|
@@ -440,7 +440,7 @@ Latency is measured around the retrieval call. It can include model initializati
 
 **Reciprocal rank:** 1.0000
 
-**Retrieval latency:** 1.0427 seconds
+**Retrieval latency:** 1.2494 seconds
 
 | Rank | Chunk ID | Source | Score | Relevant |
 |---:|---|---|---:|---|
@@ -462,7 +462,7 @@ Latency is measured around the retrieval call. It can include model initializati
 
 **Retrieval result:** Failed
 
-**Retrieval latency:** 1.0615 seconds
+**Retrieval latency:** 1.2761 seconds
 
 | Rank | Chunk ID | Source | Score | Relevant |
 |---:|---|---|---:|---|
@@ -486,7 +486,7 @@ Latency is measured around the retrieval call. It can include model initializati
 
 **Reciprocal rank:** 0.2000
 
-**Retrieval latency:** 1.0454 seconds
+**Retrieval latency:** 1.3800 seconds
 
 | Rank | Chunk ID | Source | Score | Relevant |
 |---:|---|---|---:|---|
@@ -508,7 +508,7 @@ Latency is measured around the retrieval call. It can include model initializati
 
 **Retrieval result:** Failed
 
-**Retrieval latency:** 1.0446 seconds
+**Retrieval latency:** 1.2922 seconds
 
 | Rank | Chunk ID | Source | Score | Relevant |
 |---:|---|---|---:|---|
@@ -532,7 +532,7 @@ Latency is measured around the retrieval call. It can include model initializati
 
 **Reciprocal rank:** 1.0000
 
-**Retrieval latency:** 1.0420 seconds
+**Retrieval latency:** 1.8650 seconds
 
 | Rank | Chunk ID | Source | Score | Relevant |
 |---:|---|---|---:|---|
@@ -556,7 +556,7 @@ Latency is measured around the retrieval call. It can include model initializati
 
 **Reciprocal rank:** 1.0000
 
-**Retrieval latency:** 1.0896 seconds
+**Retrieval latency:** 1.3920 seconds
 
 | Rank | Chunk ID | Source | Score | Relevant |
 |---:|---|---|---:|---|
@@ -580,7 +580,7 @@ Latency is measured around the retrieval call. It can include model initializati
 
 **Reciprocal rank:** 1.0000
 
-**Retrieval latency:** 1.0440 seconds
+**Retrieval latency:** 1.3135 seconds
 
 | Rank | Chunk ID | Source | Score | Relevant |
 |---:|---|---|---:|---|
@@ -602,7 +602,7 @@ Latency is measured around the retrieval call. It can include model initializati
 
 **Retrieval result:** Failed
 
-**Retrieval latency:** 1.0535 seconds
+**Retrieval latency:** 1.3837 seconds
 
 | Rank | Chunk ID | Source | Score | Relevant |
 |---:|---|---|---:|---|
@@ -626,7 +626,7 @@ Latency is measured around the retrieval call. It can include model initializati
 
 **Reciprocal rank:** 0.5000
 
-**Retrieval latency:** 1.0674 seconds
+**Retrieval latency:** 1.3438 seconds
 
 | Rank | Chunk ID | Source | Score | Relevant |
 |---:|---|---|---:|---|
@@ -648,7 +648,7 @@ Latency is measured around the retrieval call. It can include model initializati
 
 **Retrieval result:** Failed
 
-**Retrieval latency:** 1.0520 seconds
+**Retrieval latency:** 2.3818 seconds
 
 | Rank | Chunk ID | Source | Score | Relevant |
 |---:|---|---|---:|---|
@@ -670,7 +670,7 @@ Latency is measured around the retrieval call. It can include model initializati
 
 **Retrieval result:** Failed
 
-**Retrieval latency:** 1.1028 seconds
+**Retrieval latency:** 1.4468 seconds
 
 | Rank | Chunk ID | Source | Score | Relevant |
 |---:|---|---|---:|---|
@@ -692,7 +692,7 @@ Latency is measured around the retrieval call. It can include model initializati
 
 **Retrieval result:** Failed
 
-**Retrieval latency:** 1.0909 seconds
+**Retrieval latency:** 1.5133 seconds
 
 | Rank | Chunk ID | Source | Score | Relevant |
 |---:|---|---|---:|---|
@@ -714,7 +714,7 @@ Latency is measured around the retrieval call. It can include model initializati
 
 **Retrieval result:** Failed
 
-**Retrieval latency:** 1.0448 seconds
+**Retrieval latency:** 1.3526 seconds
 
 | Rank | Chunk ID | Source | Score | Relevant |
 |---:|---|---|---:|---|
@@ -738,7 +738,7 @@ Latency is measured around the retrieval call. It can include model initializati
 
 **Reciprocal rank:** 0.5000
 
-**Retrieval latency:** 1.0624 seconds
+**Retrieval latency:** 1.9878 seconds
 
 | Rank | Chunk ID | Source | Score | Relevant |
 |---:|---|---|---:|---|
@@ -760,7 +760,7 @@ Latency is measured around the retrieval call. It can include model initializati
 
 **Retrieval result:** Failed
 
-**Retrieval latency:** 1.0474 seconds
+**Retrieval latency:** 1.4035 seconds
 
 | Rank | Chunk ID | Source | Score | Relevant |
 |---:|---|---|---:|---|
@@ -782,7 +782,7 @@ Latency is measured around the retrieval call. It can include model initializati
 
 **Retrieval result:** Failed
 
-**Retrieval latency:** 1.1525 seconds
+**Retrieval latency:** 1.3431 seconds
 
 | Rank | Chunk ID | Source | Score | Relevant |
 |---:|---|---|---:|---|
@@ -806,7 +806,7 @@ Latency is measured around the retrieval call. It can include model initializati
 
 **Reciprocal rank:** 1.0000
 
-**Retrieval latency:** 1.0508 seconds
+**Retrieval latency:** 1.4008 seconds
 
 | Rank | Chunk ID | Source | Score | Relevant |
 |---:|---|---|---:|---|
@@ -828,7 +828,7 @@ Latency is measured around the retrieval call. It can include model initializati
 
 **Retrieval result:** Failed
 
-**Retrieval latency:** 1.1237 seconds
+**Retrieval latency:** 1.2938 seconds
 
 | Rank | Chunk ID | Source | Score | Relevant |
 |---:|---|---|---:|---|
@@ -850,7 +850,7 @@ Latency is measured around the retrieval call. It can include model initializati
 
 **Retrieval result:** Failed
 
-**Retrieval latency:** 1.1050 seconds
+**Retrieval latency:** 1.3211 seconds
 
 | Rank | Chunk ID | Source | Score | Relevant |
 |---:|---|---|---:|---|
@@ -860,9 +860,360 @@ Latency is measured around the retrieval call. It can include model initializati
 | 4 | `tutorial/path-params.md#12` | `tutorial/path-params.md` | 0.3894 | No |
 | 5 | `tutorial/path-params-numeric-validations.md#1` | `tutorial/path-params-numeric-validations.md` | 0.3841 | No |
 
+### q41
+
+**Question:** How can you prevent clients from sending extra query parameters in FastAPI?
+
+**Expected answer:** Use Pydantic model configuration with extra set to forbid.
+
+**Expected source:** `tutorial/query-param-models.md`
+
+**Expected evidence:** You can use Pydantic's model configuration to `forbid` any `extra` fields:
+
+**Retrieval result:** Failed
+
+**Retrieval latency:** 1.4966 seconds
+
+| Rank | Chunk ID | Source | Score | Relevant |
+|---:|---|---|---:|---|
+| 1 | `tutorial/query-params.md#2` | `tutorial/query-params.md` | 0.6716 | No |
+| 2 | `tutorial/query-params-str-validations.md#0` | `tutorial/query-params-str-validations.md` | 0.6681 | No |
+| 3 | `tutorial/query-params-str-validations.md#15` | `tutorial/query-params-str-validations.md` | 0.6436 | No |
+| 4 | `tutorial/header-param-models.md#5` | `tutorial/header-param-models.md` | 0.6401 | No |
+| 5 | `tutorial/query-param-models.md#0` | `tutorial/query-param-models.md` | 0.6373 | No |
+
+### q42
+
+**Question:** What happens when a client sends an extra query parameter that is forbidden?
+
+**Expected answer:** FastAPI returns an error response indicating that the extra query parameter is not allowed.
+
+**Expected source:** `tutorial/query-param-models.md`
+
+**Expected evidence:** If a client tries to send some **extra** data in the **query parameters**, they will receive an **error** response.
+
+**First relevant rank:** 1
+
+**Reciprocal rank:** 1.0000
+
+**Retrieval latency:** 1.4689 seconds
+
+| Rank | Chunk ID | Source | Score | Relevant |
+|---:|---|---|---:|---|
+| 1 | `tutorial/query-param-models.md#2` | `tutorial/query-param-models.md` | 0.5603 | Yes |
+| 2 | `tutorial/query-params.md#0` | `tutorial/query-params.md` | 0.5245 | No |
+| 3 | `tutorial/query-params.md#1` | `tutorial/query-params.md` | 0.4960 | No |
+| 4 | `tutorial/query-params-str-validations.md#12` | `tutorial/query-params-str-validations.md` | 0.4815 | No |
+| 5 | `tutorial/query-params.md#3` | `tutorial/query-params.md` | 0.4767 | No |
+
+### q43
+
+**Question:** Can multiple query parameter models be declared in a FastAPI endpoint?
+
+**Expected answer:** Yes, multiple query parameter models can be declared and combined with individual query parameters or dependencies.
+
+**Expected source:** `tutorial/query-param-models.md`
+
+**Expected evidence:** You can declare multiple query parameter models, and combine them with individual query parameters or dependencies.
+
+**Retrieval result:** Failed
+
+**Retrieval latency:** 1.7352 seconds
+
+| Rank | Chunk ID | Source | Score | Relevant |
+|---:|---|---|---:|---|
+| 1 | `tutorial/query-param-models.md#0` | `tutorial/query-param-models.md` | 0.8061 | No |
+| 2 | `tutorial/query-param-models.md#1` | `tutorial/query-param-models.md` | 0.6904 | No |
+| 3 | `tutorial/query-param-models.md#4` | `tutorial/query-param-models.md` | 0.6781 | No |
+| 4 | `tutorial/body.md#6` | `tutorial/body.md` | 0.6712 | No |
+| 5 | `tutorial/header-param-models.md#5` | `tutorial/header-param-models.md` | 0.6686 | No |
+
+### q44
+
+**Question:** How are query parameters handled when multiple parameter models are combined?
+
+**Expected answer:** The request parameters remain at the same level, and each model validates its parameters independently.
+
+**Expected source:** `tutorial/query-param-models.md`
+
+**Expected evidence:** The request parameters stay at the same level.
+
+**First relevant rank:** 1
+
+**Reciprocal rank:** 1.0000
+
+**Retrieval latency:** 1.4636 seconds
+
+| Rank | Chunk ID | Source | Score | Relevant |
+|---:|---|---|---:|---|
+| 1 | `tutorial/query-param-models.md#3` | `tutorial/query-param-models.md` | 0.7113 | Yes |
+| 2 | `tutorial/query-param-models.md#0` | `tutorial/query-param-models.md` | 0.6144 | No |
+| 3 | `tutorial/header-param-models.md#4` | `tutorial/header-param-models.md` | 0.6075 | No |
+| 4 | `tutorial/cookie-param-models.md#5` | `tutorial/cookie-param-models.md` | 0.5759 | No |
+| 5 | `tutorial/body-multiple-params.md#4` | `tutorial/body-multiple-params.md` | 0.5502 | No |
+
+### q45
+
+**Question:** What happens when two query parameter models share the same parameter name or alias?
+
+**Expected answer:** Each model validates that request parameter independently.
+
+**Expected source:** `tutorial/query-param-models.md`
+
+**Expected evidence:** If models share a parameter name or alias, each model validates that request parameter independently.
+
+**First relevant rank:** 1
+
+**Reciprocal rank:** 1.0000
+
+**Retrieval latency:** 2.6671 seconds
+
+| Rank | Chunk ID | Source | Score | Relevant |
+|---:|---|---|---:|---|
+| 1 | `tutorial/query-param-models.md#3` | `tutorial/query-param-models.md` | 0.6040 | Yes |
+| 2 | `tutorial/header-param-models.md#4` | `tutorial/header-param-models.md` | 0.5660 | No |
+| 3 | `tutorial/query-params-str-validations.md#17` | `tutorial/query-params-str-validations.md` | 0.5446 | No |
+| 4 | `tutorial/query-param-models.md#0` | `tutorial/query-param-models.md` | 0.5088 | No |
+| 5 | `release-notes.md#19` | `release-notes.md` | 0.4500 | No |
+
+### q46
+
+**Question:** How can you make a query parameter model optional in FastAPI?
+
+**Expected answer:** Declare the model with | None and provide a default value of None.
+
+**Expected source:** `tutorial/query-param-models.md`
+
+**Expected evidence:** Declare a query parameter model with `| None` and a default of `None` to make the group optional.
+
+**First relevant rank:** 2
+
+**Reciprocal rank:** 0.5000
+
+**Retrieval latency:** 2.8455 seconds
+
+| Rank | Chunk ID | Source | Score | Relevant |
+|---:|---|---|---:|---|
+| 1 | `tutorial/query-params.md#2` | `tutorial/query-params.md` | 0.8041 | No |
+| 2 | `tutorial/query-param-models.md#4` | `tutorial/query-param-models.md` | 0.7471 | Yes |
+| 3 | `tutorial/query-param-models.md#0` | `tutorial/query-param-models.md` | 0.7277 | No |
+| 4 | `tutorial/header-param-models.md#5` | `tutorial/header-param-models.md` | 0.7148 | No |
+| 5 | `tutorial/query-params-str-validations.md#0` | `tutorial/query-params-str-validations.md` | 0.6958 | No |
+
+### q47
+
+**Question:** What happens if only one field of an optional date range query parameter model is provided?
+
+**Expected answer:** FastAPI validates the model and requires both fields if either field is provided.
+
+**Expected source:** `tutorial/query-param-models.md`
+
+**Expected evidence:** If either is sent, FastAPI validates the model and requires both fields.
+
+**First relevant rank:** 2
+
+**Reciprocal rank:** 0.5000
+
+**Retrieval latency:** 1.3678 seconds
+
+| Rank | Chunk ID | Source | Score | Relevant |
+|---:|---|---|---:|---|
+| 1 | `tutorial/query-params-str-validations.md#10` | `tutorial/query-params-str-validations.md` | 0.5222 | No |
+| 2 | `tutorial/query-param-models.md#4` | `tutorial/query-param-models.md` | 0.5093 | Yes |
+| 3 | `tutorial/query-param-models.md#3` | `tutorial/query-param-models.md` | 0.4837 | No |
+| 4 | `release-notes.md#10` | `release-notes.md` | 0.4545 | No |
+| 5 | `tutorial/query-params-str-validations.md#11` | `tutorial/query-params-str-validations.md` | 0.4534 | No |
+
+### q48
+
+**Question:** Why does FastAPI consider a query parameter optional when its default value is None?
+
+**Expected answer:** The default value None tells FastAPI that the parameter is not required.
+
+**Expected source:** `tutorial/query-params-str-validations.md`
+
+**Expected evidence:** FastAPI will know that the value of `q` is not required because of the default value `= None`.
+
+**First relevant rank:** 2
+
+**Reciprocal rank:** 0.5000
+
+**Retrieval latency:** 1.9874 seconds
+
+| Rank | Chunk ID | Source | Score | Relevant |
+|---:|---|---|---:|---|
+| 1 | `tutorial/query-params.md#2` | `tutorial/query-params.md` | 0.7806 | No |
+| 2 | `tutorial/query-params-str-validations.md#0` | `tutorial/query-params-str-validations.md` | 0.7188 | Yes |
+| 3 | `tutorial/query-params-str-validations.md#15` | `tutorial/query-params-str-validations.md` | 0.6314 | No |
+| 4 | `tutorial/query-params-str-validations.md#7` | `tutorial/query-params-str-validations.md` | 0.6255 | No |
+| 5 | `tutorial/query-params-str-validations.md#3` | `tutorial/query-params-str-validations.md` | 0.6220 | No |
+
+### q49
+
+**Question:** Which Python imports are needed to add additional query parameter validation using Annotated?
+
+**Expected answer:** Import Query from fastapi and Annotated from typing.
+
+**Expected source:** `tutorial/query-params-str-validations.md`
+
+**Expected evidence:** * `Query` from `fastapi`
+* `Annotated` from `typing`
+
+**Retrieval result:** Failed
+
+**Retrieval latency:** 1.5225 seconds
+
+| Rank | Chunk ID | Source | Score | Relevant |
+|---:|---|---|---:|---|
+| 1 | `tutorial/query-params-str-validations.md#8` | `tutorial/query-params-str-validations.md` | 0.7708 | No |
+| 2 | `tutorial/query-params-str-validations.md#7` | `tutorial/query-params-str-validations.md` | 0.7033 | No |
+| 3 | `tutorial/query-params-str-validations.md#6` | `tutorial/query-params-str-validations.md` | 0.6913 | No |
+| 4 | `tutorial/path-params-numeric-validations.md#2` | `tutorial/path-params-numeric-validations.md` | 0.6735 | No |
+| 5 | `tutorial/query-params-str-validations.md#11` | `tutorial/query-params-str-validations.md` | 0.6720 | No |
+
+### q50
+
+**Question:** How can you restrict an optional query parameter to a maximum length of 50 characters?
+
+**Expected answer:** Use Annotated with Query(max_length=50) and give the parameter a default value of None.
+
+**Expected source:** `tutorial/query-params-str-validations.md`
+
+**Expected evidence:** add `Query` inside of `Annotated`, and set the parameter `max_length` to `50`:
+
+**First relevant rank:** 1
+
+**Reciprocal rank:** 1.0000
+
+**Retrieval latency:** 1.5399 seconds
+
+| Rank | Chunk ID | Source | Score | Relevant |
+|---:|---|---|---:|---|
+| 1 | `tutorial/query-params-str-validations.md#3` | `tutorial/query-params-str-validations.md` | 0.6206 | Yes |
+| 2 | `tutorial/query-params-str-validations.md#10` | `tutorial/query-params-str-validations.md` | 0.5183 | No |
+| 3 | `tutorial/query-params-str-validations.md#5` | `tutorial/query-params-str-validations.md` | 0.5015 | No |
+| 4 | `tutorial/query-params-str-validations.md#12` | `tutorial/query-params-str-validations.md` | 0.4987 | No |
+| 5 | `tutorial/query-params.md#5` | `tutorial/query-params.md` | 0.4820 | No |
+
+### q51
+
+**Question:** What are the benefits of using Annotated for FastAPI query parameter validation?
+
+**Expected answer:** It provides validation, clear error messages, and documents the parameter in the OpenAPI schema.
+
+**Expected source:** `tutorial/query-params-str-validations.md`
+
+**Expected evidence:** * **Validate** the data making sure that the max length is 50 characters
+* Show a **clear error** for the client when the data is not valid
+* **Document** the parameter in the OpenAPI schema
+
+**First relevant rank:** 1
+
+**Reciprocal rank:** 1.0000
+
+**Retrieval latency:** 2.9006 seconds
+
+| Rank | Chunk ID | Source | Score | Relevant |
+|---:|---|---|---:|---|
+| 1 | `tutorial/query-params-str-validations.md#3` | `tutorial/query-params-str-validations.md` | 0.7120 | Yes |
+| 2 | `tutorial/query-params-str-validations.md#7` | `tutorial/query-params-str-validations.md` | 0.7066 | No |
+| 3 | `tutorial/query-params-str-validations.md#1` | `tutorial/query-params-str-validations.md` | 0.7058 | No |
+| 4 | `tutorial/query-params-str-validations.md#2` | `tutorial/query-params-str-validations.md` | 0.6862 | No |
+| 5 | `tutorial/query-params-str-validations.md#0` | `tutorial/query-params-str-validations.md` | 0.6851 | No |
+
+### q52
+
+**Question:** How do you declare a query parameter that accepts multiple values in FastAPI?
+
+**Expected answer:** Use Query explicitly and declare the parameter with a list type, such as list[str].
+
+**Expected source:** `tutorial/query-params-str-validations.md`
+
+**Expected evidence:** When you define a query parameter explicitly with `Query` you can also declare it to receive a list of values
+
+**Retrieval result:** Failed
+
+**Retrieval latency:** 2.6529 seconds
+
+| Rank | Chunk ID | Source | Score | Relevant |
+|---:|---|---|---:|---|
+| 1 | `tutorial/query-params-str-validations.md#15` | `tutorial/query-params-str-validations.md` | 0.7830 | No |
+| 2 | `tutorial/query-params.md#2` | `tutorial/query-params.md` | 0.7197 | No |
+| 3 | `tutorial/query-params-str-validations.md#0` | `tutorial/query-params-str-validations.md` | 0.6845 | No |
+| 4 | `tutorial/query-param-models.md#0` | `tutorial/query-param-models.md` | 0.6660 | No |
+| 5 | `tutorial/query-params-str-validations.md#4` | `tutorial/query-params-str-validations.md` | 0.6443 | No |
+
+### q53
+
+**Question:** What is the difference between using list and list[int] as a query parameter type?
+
+**Expected answer:** list[int] validates that the list contains integers, whereas list alone does not validate the contents.
+
+**Expected source:** `tutorial/query-params-str-validations.md`
+
+**Expected evidence:** But `list` alone wouldn't.
+
+**First relevant rank:** 3
+
+**Reciprocal rank:** 0.3333
+
+**Retrieval latency:** 1.5501 seconds
+
+| Rank | Chunk ID | Source | Score | Relevant |
+|---:|---|---|---:|---|
+| 1 | `tutorial/query-params.md#0` | `tutorial/query-params.md` | 0.4989 | No |
+| 2 | `python-types.md#7` | `python-types.md` | 0.4765 | No |
+| 3 | `tutorial/query-params-str-validations.md#15` | `tutorial/query-params-str-validations.md` | 0.4738 | Yes |
+| 4 | `tutorial/body-nested-models.md#1` | `tutorial/body-nested-models.md` | 0.4653 | No |
+| 5 | `tutorial/query-params-str-validations.md#17` | `tutorial/query-params-str-validations.md` | 0.4430 | No |
+
+### q54
+
+**Question:** How can you mark a query parameter as deprecated in FastAPI?
+
+**Expected answer:** Pass deprecated=True to Query.
+
+**Expected source:** `tutorial/query-params-str-validations.md`
+
+**Expected evidence:** Then pass the parameter `deprecated=True` to `Query`:
+
+**Retrieval result:** Failed
+
+**Retrieval latency:** 1.4723 seconds
+
+| Rank | Chunk ID | Source | Score | Relevant |
+|---:|---|---|---:|---|
+| 1 | `tutorial/query-params.md#2` | `tutorial/query-params.md` | 0.6928 | No |
+| 2 | `tutorial/query-params-str-validations.md#0` | `tutorial/query-params-str-validations.md` | 0.6758 | No |
+| 3 | `tutorial/query-params-str-validations.md#4` | `tutorial/query-params-str-validations.md` | 0.6444 | No |
+| 4 | `tutorial/query-params-str-validations.md#15` | `tutorial/query-params-str-validations.md` | 0.6311 | No |
+| 5 | `release-notes.md#12` | `release-notes.md` | 0.6300 | No |
+
+### q55
+
+**Question:** Can FastAPI query parameters contain an explicit null value like JSON request bodies?
+
+**Expected answer:** No. Query parameters are received as strings, so values such as None or null are sent as strings. JSON request bodies can contain an explicit null value.
+
+**Expected source:** `tutorial/query-params-str-validations.md`
+
+**Expected evidence:** JSON request bodies, unlike query parameters, can contain an explicit `null` value.
+
+**Retrieval result:** Failed
+
+**Retrieval latency:** 1.4044 seconds
+
+| Rank | Chunk ID | Source | Score | Relevant |
+|---:|---|---|---:|---|
+| 1 | `release-notes.md#30` | `release-notes.md` | 0.7109 | No |
+| 2 | `tutorial/body.md#6` | `tutorial/body.md` | 0.6488 | No |
+| 3 | `tutorial/query-params.md#2` | `tutorial/query-params.md` | 0.6416 | No |
+| 4 | `tutorial/body-multiple-params.md#3` | `tutorial/body-multiple-params.md` | 0.6320 | No |
+| 5 | `advanced/using-request-directly.md#1` | `advanced/using-request-directly.md` | 0.6303 | No |
+
 ## 6. Retrieval Failure Analysis
 
-14 answerable questions did not retrieve a relevant chunk in the top 5.
+20 answerable questions did not retrieve a relevant chunk in the top 5.
 
 ### q10
 
@@ -1060,6 +1411,90 @@ Latency is measured around the retrieval call. It can include model initializati
 - `tutorial/path-params.md` (tutorial/path-params.md#12, score: 0.3894)
 - `tutorial/path-params-numeric-validations.md` (tutorial/path-params-numeric-validations.md#1, score: 0.3841)
 
+### q41
+
+**Question:** How can you prevent clients from sending extra query parameters in FastAPI?
+
+**Expected source:** `tutorial/query-param-models.md`
+
+**Retrieved sources:**
+
+- `tutorial/query-params.md` (tutorial/query-params.md#2, score: 0.6716)
+- `tutorial/query-params-str-validations.md` (tutorial/query-params-str-validations.md#0, score: 0.6681)
+- `tutorial/query-params-str-validations.md` (tutorial/query-params-str-validations.md#15, score: 0.6436)
+- `tutorial/header-param-models.md` (tutorial/header-param-models.md#5, score: 0.6401)
+- `tutorial/query-param-models.md` (tutorial/query-param-models.md#0, score: 0.6373)
+
+### q43
+
+**Question:** Can multiple query parameter models be declared in a FastAPI endpoint?
+
+**Expected source:** `tutorial/query-param-models.md`
+
+**Retrieved sources:**
+
+- `tutorial/query-param-models.md` (tutorial/query-param-models.md#0, score: 0.8061)
+- `tutorial/query-param-models.md` (tutorial/query-param-models.md#1, score: 0.6904)
+- `tutorial/query-param-models.md` (tutorial/query-param-models.md#4, score: 0.6781)
+- `tutorial/body.md` (tutorial/body.md#6, score: 0.6712)
+- `tutorial/header-param-models.md` (tutorial/header-param-models.md#5, score: 0.6686)
+
+### q49
+
+**Question:** Which Python imports are needed to add additional query parameter validation using Annotated?
+
+**Expected source:** `tutorial/query-params-str-validations.md`
+
+**Retrieved sources:**
+
+- `tutorial/query-params-str-validations.md` (tutorial/query-params-str-validations.md#8, score: 0.7708)
+- `tutorial/query-params-str-validations.md` (tutorial/query-params-str-validations.md#7, score: 0.7033)
+- `tutorial/query-params-str-validations.md` (tutorial/query-params-str-validations.md#6, score: 0.6913)
+- `tutorial/path-params-numeric-validations.md` (tutorial/path-params-numeric-validations.md#2, score: 0.6735)
+- `tutorial/query-params-str-validations.md` (tutorial/query-params-str-validations.md#11, score: 0.6720)
+
+### q52
+
+**Question:** How do you declare a query parameter that accepts multiple values in FastAPI?
+
+**Expected source:** `tutorial/query-params-str-validations.md`
+
+**Retrieved sources:**
+
+- `tutorial/query-params-str-validations.md` (tutorial/query-params-str-validations.md#15, score: 0.7830)
+- `tutorial/query-params.md` (tutorial/query-params.md#2, score: 0.7197)
+- `tutorial/query-params-str-validations.md` (tutorial/query-params-str-validations.md#0, score: 0.6845)
+- `tutorial/query-param-models.md` (tutorial/query-param-models.md#0, score: 0.6660)
+- `tutorial/query-params-str-validations.md` (tutorial/query-params-str-validations.md#4, score: 0.6443)
+
+### q54
+
+**Question:** How can you mark a query parameter as deprecated in FastAPI?
+
+**Expected source:** `tutorial/query-params-str-validations.md`
+
+**Retrieved sources:**
+
+- `tutorial/query-params.md` (tutorial/query-params.md#2, score: 0.6928)
+- `tutorial/query-params-str-validations.md` (tutorial/query-params-str-validations.md#0, score: 0.6758)
+- `tutorial/query-params-str-validations.md` (tutorial/query-params-str-validations.md#4, score: 0.6444)
+- `tutorial/query-params-str-validations.md` (tutorial/query-params-str-validations.md#15, score: 0.6311)
+- `release-notes.md` (release-notes.md#12, score: 0.6300)
+
+### q55
+
+**Question:** Can FastAPI query parameters contain an explicit null value like JSON request bodies?
+
+**Expected source:** `tutorial/query-params-str-validations.md`
+
+**Retrieved sources:**
+
+- `release-notes.md` (release-notes.md#30, score: 0.7109)
+- `tutorial/body.md` (tutorial/body.md#6, score: 0.6488)
+- `tutorial/query-params.md` (tutorial/query-params.md#2, score: 0.6416)
+- `tutorial/body-multiple-params.md` (tutorial/body-multiple-params.md#3, score: 0.6320)
+- `advanced/using-request-directly.md` (advanced/using-request-directly.md#1, score: 0.6303)
+
 ## 7. Unanswerable Questions
 
 - **q21:** How do I connect FastAPI to an Elasticsearch cluster?
@@ -1072,4 +1507,4 @@ These questions are excluded from Recall@K and MRR. Answer-generation abstention
 
 ## 8. Conclusion
 
-Vector achieved Recall@5 of 60.00% and MRR of 0.3862.
+Vector achieved Recall@5 of 60.00% and MRR of 0.4070.
